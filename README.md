@@ -81,6 +81,7 @@ AquaAssist executes a **Dual-Path Neuro-Symbolic Pipeline** (`app.py`: `run_aqua
                                        [Bilingual Advisory + Edge-TTS + Audit Log]
                                         (te-IN-ShrutiNeural / en-IN-NeerjaNeural)
 ```
+<img width="1527" height="1300" alt="AquaAssist System Architecture" src="https://github.com/user-attachments/assets/ace6f6ca-6283-4c73-a4ac-59c2de100706" />
 
 ---
 
